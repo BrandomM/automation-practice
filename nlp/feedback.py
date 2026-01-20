@@ -29,7 +29,6 @@ Debes devolver EXCLUSIVAMENTE un JSON válido con esta estructura:
 
 No incluyas nada afuera del JSON.
 """
-
 def single_answer_feedback(user_input):
     response = client.responses.parse(
     model="gpt-5-nano",

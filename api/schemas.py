@@ -23,6 +23,15 @@ class AnswerIn(BaseModel):
     class Config:
         from_attributes = True
 
+class AnswerCreateIn(BaseModel):
+    attemptId: Optional[int]
+    questionId: Optional[int]
+    score: Optional[int]
+    feedback: Optional[str]
+    
+    class Config:
+        from_attributes = True
+
 class AttemptIn(BaseModel):
     userId: Optional[int]
     answerList: List[AnswerIn]

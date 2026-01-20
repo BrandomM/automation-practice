@@ -1,2 +1,7 @@
 psycopg2
 OpenAI
+fastapi
+sqlalchemy
+pydantic
+dotenv
+uvicorn
